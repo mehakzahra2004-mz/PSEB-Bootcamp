@@ -3,13 +3,6 @@
 **Assignment — Active Directory Penetration Testing (GOAD-Mini:
 sevenkingdoms.local)**
 
-|  | PSEB-CYB-2 |
-|----|----|
-| **Marks / Target** | 100 marks total \| Target: KINGSLANDING (192.168.56.10), sevenkingdoms.local |
-| **Credentials** | robert.baratheon / iamthekingoftheworld (ordinary user, no admin rights) |
-| **Rules** | Open notes (your own lab manual only). Restore the baseline snapshot before starting. |
-| **Submission** | One PDF: every screenshot + every exact-answer line filled in. Name and roll number on page 1. |
-
 # **Name: Mehak Zahra**
 
 ------------------------------------------------------------------------
